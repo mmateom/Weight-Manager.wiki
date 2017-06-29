@@ -1,6 +1,6 @@
 # Weight Manager
 
-This app is part of the [POSEIDON project](http://www.poseidon-project.org/), which intends to empower people with Down Syndrome with new tools to make them live more independently. 
+This app is part of the [POSEIDON project](http://www.poseidon-project.org/), which intends to empower people with Down Syndrome with new tools to help them live more independently. 
 
 
 ## Why this app?
@@ -41,7 +41,7 @@ The app gives feedback to the user telling him his current body shape (e.g. Your
 ### Track user's activity
 
 * Track user’s activity. User can select between four activities: walk, run, cycle or dance.
-* Steps, calories burnt, heart rate and exercise time are recorder.
+* Steps, calories burnt, heart rate and exercise time are recorded.
 * When a goal is completed, such as completing daily steps, the user will be congratulated.
 
 ### Customization functionalities
